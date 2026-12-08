@@ -6,13 +6,13 @@
     <description>In-app updates for FlicKey for Windows.</description>
     <language>en</language>
     <item>
-      <title>FlicKey 0.2.2</title>
-      <pubDate>Fri, 04 Dec 2026 01:34:46 +0000</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <title>FlicKey 0.2.3</title>
+      <pubDate>Tue, 08 Dec 2026 19:21:17 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
       <link>https://flickey.site</link>
-      <enclosure url="https://github.com/alfital2/FlicKey/releases/download/win-v0.2.2/FlicKey-Setup-0.2.2-x64.exe" sparkle:os="windows-x64" sparkle:edSignature="DA5u3vNJzklcLDnUe0m5EkzA+HMxTqFbWnroLXmRlRsNPprvezVQhJMd3EzrZPhyMYyDK4mTA9+NID1MxvHuDw==" length="20518744" sparkle:installerArguments="/SILENT /SUPPRESSMSGBOXES /NORESTART" type="application/octet-stream" />
-      <enclosure url="https://github.com/alfital2/FlicKey/releases/download/win-v0.2.2/FlicKey-Setup-0.2.2-arm64.exe" sparkle:os="windows-arm64" sparkle:edSignature="VGQF5r6yfFV8UDyayjszjAkbAqrf0seDOPlI0A44Rg+SZjcm7R4brCM91gQoFmyTzI6mf0nclB7a1VyXwGejBA==" length="20139303" sparkle:installerArguments="/SILENT /SUPPRESSMSGBOXES /NORESTART" type="application/octet-stream" />
+      <enclosure url="https://github.com/alfital2/FlicKey/releases/download/win-v0.2.3/FlicKey-Setup-0.2.3-x64.exe" sparkle:os="windows-x64" sparkle:edSignature="IA9R3976EMu3JLG6p1A2ZFt7SQ8rfChLwAFYmFr6XuMxL1ilPijLJkl4epDYTmL1rChV39iyBn1H9tOn8isfCA==" length="20543647" sparkle:installerArguments="/SILENT /SUPPRESSMSGBOXES /NORESTART" type="application/octet-stream" />
+      <enclosure url="https://github.com/alfital2/FlicKey/releases/download/win-v0.2.3/FlicKey-Setup-0.2.3-arm64.exe" sparkle:os="windows-arm64" sparkle:edSignature="DofwKXTPj22vgwLOPLEnvAtMBrrYaIWw8gHDDOSx6wKR9iRcmFA9m6qlmAHj4hx341flBmHCTq3kuH0TuBggBg==" length="20168909" sparkle:installerArguments="/SILENT /SUPPRESSMSGBOXES /NORESTART" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
