@@ -344,9 +344,6 @@
   .foot-brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:var(--ink)}
   .foot-in a{color:var(--ink-soft)}.foot-in a:hover{color:var(--g1)}
   .foot-links{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
-  .notice{position:relative;z-index:60;background:#FFF4D6;border-bottom:1px solid #F0D58A;color:#5C4400;font-size:14px;line-height:1.45;text-align:center;padding:9px 18px}
-  .notice b{font-weight:700}
-  .free-note{margin:22px auto 26px;max-width:760px;background:#FFF4D6;border:1px solid #F0D58A;color:#5C4400;border-radius:14px;padding:12px 18px;font-size:15px;text-align:center}
 </style>
 </head>
 <body>
@@ -363,7 +360,6 @@
   </svg>
 </template>
 
-<div class="notice" role="status"><b>Heads up:</b> we're having an issue with our license provider, so buying a license may not work right now. It's being handled. The free trial works as usual.</div>
 
 <nav id="nav">
   <div class="wrap nav-in">
@@ -656,7 +652,7 @@
     <div class="priv-grid reveal" data-d="1">
       <div class="priv"><h3><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Local text processing</h3><p>Conversion runs on your Mac. Layout memory and words learned from undone auto-fixes are stored locally. Your documents, messages, and keystrokes are not uploaded as part of switching or conversion.</p></div>
       <div class="priv"><h3><svg viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 10.6a3 3 0 0 0 4.2 4.2"/><path d="M9.8 5.1A9 9 0 0 1 21 12a16 16 0 0 1-2.1 2.9"/><path d="M6.2 6.2A16 16 0 0 0 3 12a9 9 0 0 0 11.5 6.3"/></svg>No account, no tracking</h3><p>No sign-in or automatic usage analytics in the app. Diagnostic reports and blocked-word feedback are shared only when you review them and choose to send them through your email or sharing app.</p></div>
-      <div class="priv"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>Updates and licensing</h3><p>Sparkle checks flickey.site for updates and downloads releases from GitHub. Lemon Squeezy handles license activation, periodic validation, and deactivation using your key and activation details. These requests contain no typing content. See the <a href="privacy.html">privacy policy</a> for the data sent.</p>
+      <div class="priv"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>Updates and licensing</h3><p>Sparkle checks flickey.site for updates and downloads releases from GitHub. Polar handles license activation, periodic validation, and deactivation using your key and activation details. These requests contain no typing content. See the <a href="privacy.html">privacy policy</a> for the data sent.</p>
         <div class="netcall" aria-hidden="true">
           <span class="nc-node nc-fk"><svg viewBox="0 0 24 24"><path d="M17 4 21 8 17 12"/><path d="M21 8H8a4 4 0 0 0-4 4"/><path d="M7 20 3 16 7 12"/><path d="M3 16h13a4 4 0 0 0 4-4"/></svg></span>
           <span class="nc-wire"><span class="nc-packet"></span></span>
@@ -679,10 +675,9 @@
 <section id="free">
   <div class="wrap">
     <div class="big reveal">Just <span class="grad">$4.99!</span></div>
-    <p class="free-note reveal">Purchases are temporarily unavailable because of an issue with our license provider. It's being handled, and we'll update this page when buying works again.</p>
     <div class="free-grid reveal" data-d="1">
       <div class="free-col"><h3>7 days, everything on</h3><p>New users get every feature for 7 days from first launch (30 days if they first launched before 9 November 2026), no account and no card. After expiry, automatic switching, auto-fix, shortcut conversion, and layout memory pause until you activate a license.</p></div>
-      <div class="free-col"><h3>Then pay what you want</h3><p>Unlock FlicKey with a one-time purchase, from $4.99, with $9.99 suggested. Activate the emailed key in the app to keep every feature working. No subscription, ever. 💙</p></div>
+      <div class="free-col"><h3>Then pay what you want</h3><p>Unlock FlicKey with a one-time purchase, from $4.99, with $9.99 suggested. Activate the emailed key in the app to keep every feature working. One license works on one Mac or one Windows PC at a time. Want both? Buy two. You can move a license to another computer. No subscription, ever. 💙</p><p style="margin-top:16px"><a class="btn" href="https://buy.polar.sh/polar_cl_pFzGcNR7qGgYeechbrzMzYUjzU9yJKcqwtiyP4Ct0T3" target="_blank" rel="noopener">Buy a license</a></p></div>
       <div class="free-col"><h3>Already using FlicKey?</h3><p>First launched before 24 July 2026 at 12:00 UTC? Every feature stays free for you, forever; support is optional. FlicKey also preserves access for existing installations it recognizes from saved preferences. See <a href="terms.html">Terms</a> for details.</p></div>
     </div>
   </div>

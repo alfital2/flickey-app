@@ -86,7 +86,7 @@
 <main>
 <div class="wrap">
   <h1><span class="grad">Privacy</span> Policy</h1>
-  <div class="updated">Last updated: 21 November 2026</div>
+  <div class="updated">Last updated: 8 December 2026</div>
 
   <p class="lead">FlicKey fixes text typed in the wrong keyboard layout. Typing is processed on your Mac; updates, licensing, and feedback you choose to share involve separate services.</p>
 
@@ -97,7 +97,7 @@
   <ul>
     <li>Text conversion is processed <b>on-device, in memory</b>. Words from undone auto-fixes and their rejection counts can be saved locally so FlicKey learns which words to leave alone.</li>
     <li>Preferences and layout memory for apps, website domains, and chats are stored locally in macOS preferences. The active tab's address is read locally; per-site memory stores the domain and preferred layout, not the full URL or page contents.</li>
-    <li>Trial state is stored in the macOS Keychain with a local preferences backup. An activated license's key, activation instance ID, and the customer name and email returned by Lemon Squeezy are stored in the Keychain.</li>
+    <li>Trial state is stored in the macOS Keychain with a local preferences backup. An activated license's key, activation instance ID, and the customer name and email returned by Polar are stored in the Keychain.</li>
   </ul>
 
   <h2>Permissions</h2>
@@ -106,7 +106,7 @@
   <h2>App connections: updates and licensing</h2>
   <ul>
     <li><b>Updates:</b> Sparkle checks <code>flickey.site/appcast.xml</code>, hosted on GitHub Pages, and downloads releases from GitHub. Automatic checks are enabled by default and can be turned off in Settings; you can also check manually. Requests include the app and Sparkle versions in the User-Agent header. Sparkle system-profile reporting is not enabled by FlicKey's default configuration.</li>
-    <li><b>Licensing:</b> activating a key requires a connection to <code>api.lemonsqueezy.com</code> and sends the license key and your Mac's name. Validation and deactivation send the key and activation instance ID. An activated license is checked again when more than three days have passed since its last successful activation or validation; failed checks may be retried. Network errors leave the activated license intact. An explicit invalid-license response removes it.</li>
+    <li><b>Licensing:</b> activating a key requires a connection to <code>api.polar.sh</code> and sends the license key and your Mac's name. Validation and deactivation send the key and activation instance ID. An activated license is checked again when more than three days have passed since its last successful activation or validation; after a failed attempt, the check is retried at most once an hour. Network errors never remove a license. A license issued by Polar is removed only when Polar says the key or activation no longer exists, for example after a refund, a revoked key, or a device removed in the customer portal. A license bought from Lemon Squeezy is never removed because of a failed or negative check.</li>
   </ul>
   <p>These requests contain no typing content. As with other internet requests, the receiving services see your IP address and request metadata such as the requested URL and HTTP headers.</p>
 
@@ -116,7 +116,7 @@
   <p>Sharing opens an email addressed to <a href="mailto:support@flickey.site">support@flickey.site</a>, or the macOS share sheet if no suitable mail client is available. Your email or chosen sharing service handles sending. Information you send to support, including your email address, reaches us through that service.</p>
 
   <h2>Purchases</h2>
-  <p>The one-time unlock is purchased through <b>Lemon Squeezy</b>, our authorized reseller and Merchant of Record. Checkout runs in your browser and handles your name, email, and payment details under Lemon Squeezy's privacy policy. The app receives license and customer details when you activate a key, but does not receive or store your payment-card details.</p>
+  <p>The one-time unlock is purchased through <b>Polar</b> (Polar Software, Inc.), our Merchant of Record. Checkout runs in your browser and handles your name, email, and payment details under Polar's privacy policy. Licenses bought from Lemon Squeezy before December 2026 keep working; the app checks them with Polar. The app receives license and customer details when you activate a key, but does not receive or store your payment-card details.</p>
 
   <h2>FlicKey for Windows</h2>
   <p>FlicKey for Windows works like the Mac app, with these differences:</p>
@@ -125,11 +125,11 @@
     <li><b>What is stored on your PC:</b> settings and learned preferences in <code>%LOCALAPPDATA%\FlicKey</code> (including the layout remembered per app, per website domain and per chat title, and words you taught it to skip), plus a short technical log without your typing. Uninstalling can remove all of it.</li>
     <li><b>The preview bubble</b> briefly reads the pixels behind it to draw its frosted background. That image stays in memory, is never saved or sent, and the bubble is hidden from screenshots and screen sharing.</li>
     <li><b>Connections:</b> to check for updates, FlicKey contacts <code>flickey.site/appcast-windows.xml</code> and downloads updates from GitHub. You can turn automatic checks off in Settings. The Microsoft Store edition gets updates from the Store instead.</li>
-    <li><b>Licensing:</b> when you activate, recheck or deactivate a license, FlicKey sends the license key and an activation id to Lemon Squeezy, as on the Mac. The license key and the trial start date are kept in Windows Credential Manager for your user account, so reinstalling does not restart the trial. Nothing you type is sent.</li>
+    <li><b>Licensing:</b> when you activate, recheck or deactivate a license, FlicKey sends the license key and an activation id to Polar (<code>api.polar.sh</code>), as on the Mac. Activation also sends your PC's name. The license key and the trial start date are kept in Windows Credential Manager for your user account, so reinstalling does not restart the trial. Nothing you type is sent.</li>
   </ul>
 
   <h2>Website visits</h2>
-  <p>This website is hosted on GitHub Pages, loads fonts from Google Fonts, and checks GitHub's API to display the latest release version. It has no analytics script. Those services receive browser requests, including your IP address and request headers. This website traffic and Lemon Squeezy checkout traffic are separate from the app's update and licensing connections.</p>
+  <p>This website is hosted on GitHub Pages, loads fonts from Google Fonts, and checks GitHub's API to display the latest release version. It has no analytics script. Those services receive browser requests, including your IP address and request headers. This website traffic and Polar checkout traffic are separate from the app's update and licensing connections.</p>
 
   <h2>Changes</h2>
   <p>We may update this policy from time to time. The current version is always available at this page, with the "Last updated" date above.</p>
